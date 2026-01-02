@@ -1,0 +1,60 @@
+# Arquivos do Sistema Operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependências (caso futuramente use npm/yarn)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build e dist (caso o projeto evolua)
+dist/
+build/
+*.min.js.map
+*.min.css.map
+
+# Cache
+.cache/
+.temp/
+.tmp/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Arquivos temporários
+*.tmp
+*.temp
